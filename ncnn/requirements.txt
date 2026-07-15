@@ -1,0 +1,25 @@
+# Core HF runtime for tencent/Youtu-VL-4B-Instruct.
+# The model card recommends transformers >=4.56.0 and <=4.57.1.
+transformers>=4.56.0,<=4.57.1
+accelerate
+safetensors
+tokenizers
+
+# PyTorch stack. Install a CUDA-specific torch wheel first if your platform
+# needs a custom index URL; these generic entries work for standard pip setups.
+torch
+torchvision
+
+# Image/data utilities used by the HF remote code and P0 dump scripts.
+numpy
+pillow
+requests
+opencv-python-headless
+
+# Hugging Face model download helpers.
+huggingface_hub
+hf_transfer
+
+# ncnn / pnnx conversion and runtime parity tests.
+pnnx
+ncnn

@@ -58,6 +58,19 @@
 <a id="quickstart"></a>
 ## 🚀 Quickstart
 
+### ncnn / pnnx deployment
+
+The [`ncnn/`](ncnn/) directory provides a CMake C++ runtime, pnnx export and
+module-parity tools, deterministic visual/text fixtures, and Windows/Linux
+validation notes. The port keeps raw reference outputs and explicitly separates
+module-level numerical checks from full-checkpoint end-to-end claims.
+
+```bash
+cmake -S ncnn -B build-ncnn -Dncnn_DIR=/path/to/ncnn/lib/cmake/ncnn
+cmake --build build-ncnn --parallel
+ctest --test-dir build-ncnn --output-on-failure
+```
+
 ### Using Transformers to Chat
 
 Ensure your Python environment has the `transformers` library installed and that the version meets the requirements.

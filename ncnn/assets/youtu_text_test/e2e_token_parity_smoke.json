@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-07-10T06:53:43.324674+00:00",
+  "sample": "en_short",
+  "prompt_text": "",
+  "prompt_ids": [
+    128000,
+    198
+  ],
+  "runner_prompt_ids": [
+    128000,
+    198
+  ],
+  "torch_generated_ids": [
+    837
+  ],
+  "ncnn_generated_ids": [
+    837
+  ],
+  "prompt_ids_match": true,
+  "generated_ids_match": true,
+  "max_new_tokens": 1,
+  "runner_stdout": "[prefill] full_decoder_prefill_ncnn tokens=2 dynamic_seq=1 ms=14022.7\n[decode] step=0 token_id=837 text=\"The\"\n[ids] prompt=[128000, 198]\n[ids] generated=[837]\n[text] The\n"
+}

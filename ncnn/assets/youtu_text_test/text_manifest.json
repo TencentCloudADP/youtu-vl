@@ -1,0 +1,24 @@
+{
+  "model": {
+    "hf_model_id": "tencent/Youtu-VL-4B-Instruct",
+    "local_dir": "assets/hf/Youtu-VL-4B-Instruct",
+    "revision": ""
+  },
+  "samples": [
+    {
+      "id": "en_short",
+      "purpose": "Short English text-only baseline for embed/decoder/lm_head dumps.",
+      "text": "Briefly introduce the role of ncnn in on-device AI inference."
+    },
+    {
+      "id": "zh_short",
+      "purpose": "Short Chinese text-only baseline for tokenizer and generation parity.",
+      "text": "请用一句话说明 ncnn 在端侧 AI 推理中的作用。"
+    },
+    {
+      "id": "code_switch",
+      "purpose": "Mixed Chinese/English prompt for byte-level BPE and chat-template checks.",
+      "text": "Explain KV cache 的作用, and keep the answer under 30 words."
+    }
+  ]
+}

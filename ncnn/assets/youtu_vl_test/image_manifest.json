@@ -1,0 +1,68 @@
+{
+  "model": {
+    "hf_model_id": "tencent/Youtu-VL-4B-Instruct",
+    "local_dir": "assets/hf/Youtu-VL-4B-Instruct",
+    "revision": ""
+  },
+  "images": [
+    {
+      "id": "coco_cats",
+      "filename": "images/coco_cats.jpg",
+      "url": "",
+      "prompts": [
+        {
+          "id": "describe",
+          "text": "Describe this image in one sentence."
+        },
+        {
+          "id": "count_cats",
+          "text": "How many cats are visible in the image?"
+        }
+      ]
+    },
+    {
+      "id": "coco_street",
+      "filename": "images/coco_street.jpg",
+      "url": "",
+      "prompts": [
+        {
+          "id": "objects",
+          "text": "List the main objects in this street scene."
+        }
+      ]
+    },
+    {
+      "id": "synthetic_receipt",
+      "filename": "images/synthetic_receipt.png",
+      "url": "",
+      "prompts": [
+        {
+          "id": "read_text",
+          "text": "Read the visible receipt text."
+        }
+      ]
+    },
+    {
+      "id": "synthetic_bilingual_sign",
+      "filename": "images/synthetic_bilingual_sign.png",
+      "url": "",
+      "prompts": [
+        {
+          "id": "read_cn",
+          "text": "Read the Chinese text on the sign."
+        }
+      ]
+    },
+    {
+      "id": "synthetic_chart",
+      "filename": "images/synthetic_chart.png",
+      "url": "",
+      "prompts": [
+        {
+          "id": "highest_value",
+          "text": "Which bar has the highest value?"
+        }
+      ]
+    }
+  ]
+}

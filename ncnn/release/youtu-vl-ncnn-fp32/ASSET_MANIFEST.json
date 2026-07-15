@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model": "tencent/Youtu-VL-4B-Instruct",
+  "format": "ncnn",
+  "precision": "fp32",
+  "ncnn_revision": "13b6d5318c73be53bb386fa51e8067615d0eb7c1",
+  "layout": {
+    "physical_size_kib": 20917064,
+    "logical_size_kib": 40055152,
+    "hard_links": [
+      [
+        "models/text/youtu_decoder_full_manual_kv_sdpa_ncnn.ncnn.bin",
+        "models/text/youtu_decoder_full_prefill_manual_kv_sdpa_ncnn_s33.ncnn.bin"
+      ],
+      [
+        "models/text/youtu_embed_tokens_fp32.ncnn.bin",
+        "models/text/youtu_lm_head.ncnn.bin"
+      ]
+    ]
+  },
+  "files": [
+    {
+      "path": "models/text/youtu_embed_tokens_fp32.ncnn.param",
+      "bytes": 165,
+      "sha256": "34f666978377bc6f58c1b0f2ae42f33e76c0f04fb55d6b1cf887d5f6772e862e"
+    },
+    {
+      "path": "models/text/youtu_embed_tokens_fp32.ncnn.bin",
+      "bytes": 2901872644,
+      "sha256": "e60b31d849071791175af4d4d7e8129abcf8034b3e6ca5751f99b8f48577cb68"
+    },
+    {
+      "path": "models/text/youtu_decoder_full_manual_kv_sdpa_ncnn.ncnn.patched.param",
+      "bytes": 128160,
+      "sha256": "9dca77ca119946bf848b76004f0d7117ac79b2758eedee98bc5209a00f0505cd"
+    },
+    {
+      "path": "models/text/youtu_decoder_full_manual_kv_sdpa_ncnn.ncnn.bin",
+      "bytes": 16678749760,
+      "sha256": "15fc2575d9d3099256920e5b2e92e405abda57bb97d92aa239828fb420ec51a1"
+    },
+    {
+      "path": "models/text/youtu_decoder_full_prefill_manual_kv_sdpa_ncnn.dynamic.patched.param",
+      "bytes": 122718,
+      "sha256": "4a28f04f06cd7d78b1c48cfc77b28956c3de63f6eaabddac0ee38b2823debfe7"
+    },
+    {
+      "path": "models/text/youtu_decoder_full_prefill_manual_kv_sdpa_ncnn_s33.ncnn.bin",
+      "bytes": 16678749760,
+      "sha256": "15fc2575d9d3099256920e5b2e92e405abda57bb97d92aa239828fb420ec51a1",
+      "shared_with": "models/text/youtu_decoder_full_manual_kv_sdpa_ncnn.ncnn.bin"
+    },
+    {
+      "path": "models/text/youtu_decoder_final_norm.ncnn.param",
+      "bytes": 158,
+      "sha256": "3fed089deab0f6eaa727d4763a78ab857d199832b8061dfdd4d13993090950f0"
+    },
+    {
+      "path": "models/text/youtu_decoder_final_norm.ncnn.bin",
+      "bytes": 10240,
+      "sha256": "6651880d67dbf5f510c95a1992089b5aaef8e492cb73300eb6b415754cbabdba"
+    },
+    {
+      "path": "models/text/youtu_lm_head.ncnn.param",
+      "bytes": 180,
+      "sha256": "b10202e4a3ae88f1fe0c64f7c4fa59809406a1e986381ba77055e06dba8d1a59"
+    },
+    {
+      "path": "models/text/youtu_lm_head.ncnn.bin",
+      "bytes": 2901872644,
+      "sha256": "e60b31d849071791175af4d4d7e8129abcf8034b3e6ca5751f99b8f48577cb68",
+      "shared_with": "models/text/youtu_embed_tokens_fp32.ncnn.bin"
+    },
+    {
+      "path": "models/vision/youtu_vl_siglip2_encoder_dynamic.ncnn.dynamic.patched.param",
+      "bytes": 50122,
+      "sha256": "6d1a736cb1ec52eb7287d925296cba8978514ff408ad4b9d699b9e83bddf3104"
+    },
+    {
+      "path": "models/vision/youtu_vl_siglip2_encoder_dynamic.ncnn.bin",
+      "bytes": 1649411288,
+      "sha256": "3ce3dd53c891b9b72c0dae591a2b7c0af78a60d08dd43781b02b60d65c28f96e"
+    },
+    {
+      "path": "models/vision/youtu_vl_post_merger_dynamic.ncnn.dynamic.patched.param",
+      "bytes": 315,
+      "sha256": "bf5df299040b9f8dab3c6f1eb19dcd8c4e8c210fb4f3e975742618e0cac4cd5b"
+    },
+    {
+      "path": "models/vision/youtu_vl_post_merger_dynamic.ncnn.bin",
+      "bytes": 132163088,
+      "sha256": "b3b7e08607cba6a13893d1a3907fbc9aa41cf228969ec5d1a7c1b18e4c1e7a97"
+    },
+    {
+      "path": "tokenizer/tokenizer.json",
+      "bytes": 39743446,
+      "sha256": "41998384e9cea31ab97207e2ed59fed66b5481bf0c85fd04f8c7bbd3f7648a6d"
+    }
+  ]
+}

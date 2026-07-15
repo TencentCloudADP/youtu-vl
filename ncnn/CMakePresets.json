@@ -1,0 +1,54 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 16,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "ncnn-source",
+      "displayName": "Release with pinned ncnn submodule",
+      "binaryDir": "${sourceDir}/cpp/build-release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "YOUTU_USE_NCNN_SOURCE": "ON"
+      }
+    },
+    {
+      "name": "system-ncnn",
+      "displayName": "Release with installed ncnn package",
+      "binaryDir": "${sourceDir}/cpp/build-system-ncnn",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "YOUTU_USE_NCNN_SOURCE": "OFF"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "ncnn-source",
+      "configurePreset": "ncnn-source"
+    },
+    {
+      "name": "system-ncnn",
+      "configurePreset": "system-ncnn"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "ncnn-source",
+      "configurePreset": "ncnn-source",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "system-ncnn",
+      "configurePreset": "system-ncnn",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}
