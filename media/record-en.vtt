@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:09.430
+Use the GUI to make a 14-second trailer from the supplied files. No scripts.
+
+2
+00:00:09.430 --> 00:00:22.020
+Open Sea.png in GIMP. The jellyfish artwork and the wordmark are supplied.
+
+3
+00:00:22.020 --> 00:00:30.130
+Add Wordmark.png as a layer above the artwork.
+
+4
+00:00:30.130 --> 00:00:34.570
+The two layers form the opening title.
+
+5
+00:00:34.570 --> 00:00:49.880
+Export the title card as Opening.png for the video editor.
+
+6
+00:00:49.880 --> 00:00:57.220
+The title card is ready to use in Shotcut.
+
+7
+00:00:57.220 --> 00:01:08.460
+Open Shotcut to assemble the trailer.
+
+8
+00:01:08.460 --> 00:01:15.060
+Load Voyage.mp4, the supplied submarine clip.
+
+9
+00:01:15.060 --> 00:01:25.830
+Import Opening.png from GIMP.
+
+10
+00:01:25.830 --> 00:01:44.840
+Set the still image to last two seconds. Watch the duration field.
+
+11
+00:01:44.840 --> 00:01:51.840
+Place the title at the start of the timeline.
+
+12
+00:01:51.840 --> 00:02:01.600
+Reopen the submarine clip to place it after the title.
+
+13
+00:02:01.600 --> 00:02:09.370
+The clip is on the timeline. Its audio waveform is visible below the frames.
+
+14
+00:02:09.370 --> 00:02:15.860
+The timeline runs for 14 seconds. Open the Export panel.
+
+15
+00:02:15.860 --> 00:02:22.510
+Save the trailer as an MP4.
+
+16
+00:02:22.510 --> 00:02:29.480
+The Jobs panel at the top right shows the export progress.
+
+17
+00:02:29.480 --> 00:02:55.550
+The first two seconds hold on the jellyfish and the Freedive wordmark.
+
+18
+00:02:55.550 --> 00:03:21.490
+At the two-second mark, the title card cuts straight to the submarine.
+
+19
+00:03:21.490 --> 00:03:37.580
+The next 12 seconds keep the original clip and its soundtrack together.
+
+20
+00:03:37.580 --> 00:03:41.680
+Check the title, then watch the transition to the submarine clip.
+
+21
+00:03:41.680 --> 00:03:54.350
+The submarine clip follows the title. The player shows a 14-second movie.
+
+22
+00:03:54.350 --> 00:04:01.947
+Watch the final shot of the trailer.

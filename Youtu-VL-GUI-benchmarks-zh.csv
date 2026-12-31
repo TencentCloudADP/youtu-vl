@@ -1,0 +1,6 @@
+﻿模型,评测设置,总参数量,每个输出词元激活参数量,OSWorld-Verified,OSWorld 2.1 (PG),WAA (Windows Agent Arena),MacAgentBench
+Youtu-VL-GUI,纯 GUI,35B,3B,83.1,56.1,67.5,75.0
+DeepSeek-V4.1-Flash-1214,纯 GUI,552B,16B,78.8,46.2,71.9,69.8
+Holo4-35B-A3B,纯 GUI,35B,3B,77.3,23.0,59.1,51.2
+GLM-5.3-Flash,纯 GUI,320B,18B,84.7,52.2,69.3,71.1
+Qwen4-35B-A3B,纯 GUI,35B,3B,40.1,23.5,61.0,67.0
