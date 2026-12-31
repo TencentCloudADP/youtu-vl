@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://tencentcloudadp.github.io/youtu-vl/">Project Page</a> &nbsp;·&nbsp;
   <a href="https://arxiv.org/abs/2612.48633">Paper</a> &nbsp;·&nbsp;
   <a href="#gui-results">Results</a> &nbsp;·&nbsp;
   <a href="#gui-method">Method</a> &nbsp;·&nbsp;
