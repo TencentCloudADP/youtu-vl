@@ -2,13 +2,19 @@
 
 # <img src="assets/youtu-vl-logo.png" alt="Youtu-VL Logo" height="100px">
 
-[📃 License](LICENSE) • [💻 Code](https://github.com/TencentCloudADP/youtu-vl) • [📑 Technical Report](https://arxiv.org/abs/2601.19798) • [📊 Benchmarks](#benchmarks) • [🚀 Getting Started](#quickstart) • [🤗 Models](https://huggingface.co/collections/tencent/youtu)
+[📃 License](LICENSE) • [💻 Code](https://github.com/TencentCloudADP/youtu-vl) • [📑 Technical Report](https://arxiv.org/abs/2601.19798) • [📊 Benchmarks](#benchmarks) • [🚀 Getting Started](#quickstart) • [🤗 Models](https://huggingface.co/collections/tencent/youtu) • [🖥️ Youtu-VL-GUI](./youtu-vl-gui/README.md)
 </div>
 
 ## 🎯 Introduction
 
 **Youtu-VL** is a lightweight yet robust Vision-Language Model (VLM) built on the Youtu-LLM with 4B parameters. It pioneers Vision-Language Unified Autoregressive Supervision (VLUAS), which markedly strengthens visual perception and multimodal understanding. This enables a standard VLM to perform vision-centric tasks without task-specific additions. Across benchmarks, Youtu-VL stands out for its versatility, achieving competitive results on both vision-centric and general multimodal tasks.
 
+[![Youtu-VL-GUI operates macOS, Windows, and Ubuntu using only screenshots, a mouse, and a keyboard. Open the desktop demos and benchmarks.](./youtu-vl-gui/assets/desktop-preview.webp)](./youtu-vl-gui/README.md)
+
+<p align="center">
+  <a href="./youtu-vl-gui/README.md"><strong>Youtu-VL-GUI demo</strong></a> &nbsp;·&nbsp;
+  <a href="./youtu-vl-gui/README.md#benchmarks">Benchmarks</a>
+</p>
 
 ## ✨ Key Features
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="158" viewBox="0 0 960 158" role="img" aria-labelledby="title desc">
+  <title id="title">Youtu-VL-GUI · GUI-only benchmarks</title>
+  <desc id="desc">Pass rates of 75.0% on MacAgentBench and 89.6% on MacArena, and 56.1 points on OSWorld 2.1 with partial credit.</desc>
+  <style>
+    .panel { fill: #f2f7fc; }
+    .divider { stroke: #cadcec; }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; text-anchor: middle; }
+    .name { font-size: 30px; font-weight: 600; fill: #14293e; }
+    .score { font-size: 54px; font-weight: 650; letter-spacing: -1.6px; fill: #135fa6; }
+    .metric { font-size: 27px; fill: #465f75; }
+    @media (max-width: 540px) {
+      .name { font-size: 34px; letter-spacing: -1px; }
+      .metric { font-size: 32px; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #102438; }
+      .divider { stroke: #2b455e; }
+      .name { fill: #ecf5ff; }
+      .score { fill: #79cdff; }
+      .metric { fill: #b1c9df; }
+    }
+  </style>
+  <rect class="panel" width="960" height="158" rx="16"/>
+  <path class="divider" d="M320 27v104 M640 27v104"/>
+  <g transform="translate(160)">
+    <text class="name" y="40">MacAgentBench</text>
+    <text class="score" y="99">75.0%</text>
+    <text class="metric" y="137">Pass rate</text>
+  </g>
+  <g transform="translate(480)">
+    <text class="name" y="40">MacArena</text>
+    <text class="score" y="99">89.6%</text>
+    <text class="metric" y="137">Pass rate</text>
+  </g>
+  <g transform="translate(800)">
+    <text class="name" y="40">OSWorld 2.1</text>
+    <text class="score" y="99">56.1</text>
+    <text class="metric" y="137">Partial credit</text>
+  </g>
+</svg>
