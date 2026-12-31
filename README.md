@@ -1,7 +1,9 @@
+<a id="youtu-vl-gui"></a>
+
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./youtu-vl-gui/assets/youtu-vl-gui-logo-dark.png">
-    <img src="./youtu-vl-gui/assets/youtu-vl-gui-logo.png" width="100%" alt="Youtu-VL-GUI">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/youtu-vl-gui-logo-dark.png">
+    <img src="assets/youtu-vl-gui-logo.png" width="100%" alt="Youtu-VL-GUI">
   </picture>
 </h1>
 
@@ -18,22 +20,22 @@
 </p>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./youtu-vl-gui/assets/desktop-preview.webp">
-  <img src="./youtu-vl-gui/assets/desktop-actions.webp" width="100%" alt="Youtu-VL-GUI and Freedive add a porthole in Blender, plot a dive profile in Calc, and assemble a presentation in Impress.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/desktop-preview.webp">
+  <img src="assets/desktop-actions.webp" width="100%" alt="Youtu-VL-GUI and Freedive add a porthole in Blender, plot a dive profile in Calc, and assemble a presentation in Impress.">
 </picture>
 
 <p align="center">
   <strong>Youtu-VL-GUI × Freedive</strong> &nbsp;·&nbsp;
-  <a href="./youtu-vl-gui/assets/desktop-actions.webp">7 tasks, 22s</a>
+  <a href="assets/desktop-actions.webp">7 tasks, 22s</a>
 </p>
 
 <a id="gui-results"></a>
 
-## <img src="./youtu-vl-gui/assets/icon-benchmarks.svg" width="32" align="absmiddle" alt="">Benchmarks
+## <img src="assets/icon-benchmarks.svg" width="32" align="absmiddle" alt="">Benchmarks
 
 Youtu-VL-GUI activates **3B of its 35B parameters** per output token. It ranks first among the open-source models in our GUI-only comparison on these three benchmarks:
 
-![MacAgentBench: 75.0% pass rate. MacArena: 89.6% pass rate. OSWorld 2.1: 56.1 points with partial credit.](./youtu-vl-gui/assets/benchmark-highlights.svg)
+![MacAgentBench: 75.0% pass rate. MacArena: 89.6% pass rate. OSWorld 2.1: 56.1 points with partial credit.](assets/benchmark-highlights.svg)
 
 On Windows Agent Arena, the pass rate rose from 61.0% for the base model to **67.5%**. The agent also completed **206 of 300** OfficeBench workflows and **458 of 642** WordEval edits.
 
@@ -141,13 +143,13 @@ Outside the Hybrid column, scores are GUI-only unless marked <sup>H</sup> (Hybri
 <sub>Training included trajectories from MacAgentBench, OSWorld-Verified, and OSWorld 2.1.</sub>
 
 ### Model size vs. GUI-only score · Six benchmarks
-![GUI-only scores by total parameter count on MacAgentBench, MacArena, Windows Agent Arena, OSWorld 2.1, OfficeBench, and WordEval](./youtu-vl-gui/assets/teaser.png)
+![GUI-only scores by total parameter count on MacAgentBench, MacArena, Windows Agent Arena, OSWorld 2.1, OfficeBench, and WordEval](assets/teaser.png)
 
 Dashed lines trace the best scores achieved by open-source baselines up to each model size. Points marked † are from OSWorld 2.0 and do not count toward the OSWorld 2.1 comparison.
 
 <a id="gui-method"></a>
 
-## <img src="./youtu-vl-gui/assets/icon-method.svg" width="32" align="absmiddle" alt="">How it works
+## <img src="assets/icon-method.svg" width="32" align="absmiddle" alt="">How it works
 
 **Youtu-VL-GUI chooses the actions. Freedive carries them out.** The model can click a spreadsheet cell, enter a value, and press Enter in one turn. When it opens **Save As**, it asks for a fresh screenshot to check which field has focus before typing the filename.
 
@@ -159,13 +161,13 @@ Dashed lines trace the best scores achieved by open-source baselines up to each 
 
 <a id="gui-release"></a>
 
-## <img src="./youtu-vl-gui/assets/icon-release.svg" width="32" align="absmiddle" alt="">Release
+## <img src="assets/icon-release.svg" width="32" align="absmiddle" alt="">Release
 
 We plan to release the Youtu-VL-GUI model first, then publish the Freedive code in stages.
 
 <a id="gui-citation"></a>
 
-## <img src="./youtu-vl-gui/assets/icon-citation.svg" width="32" align="absmiddle" alt="">Citation
+## <img src="assets/icon-citation.svg" width="32" align="absmiddle" alt="">Citation
 
 ```bibtex
 @misc{youtu-vl-gui,
@@ -183,7 +185,7 @@ We plan to release the Youtu-VL-GUI model first, then publish the Freedive code 
 
 # <img src="assets/youtu-vl-logo.png" alt="Youtu-VL Logo" height="100px">
 
-[📃 License](LICENSE) • [💻 Code](https://github.com/TencentCloudADP/youtu-vl) • [📑 Technical Report](https://arxiv.org/abs/2601.19798) • [📊 Benchmarks](#vl-benchmarks) • [🚀 Getting Started](#quickstart) • [🤗 Models](https://huggingface.co/collections/tencent/youtu) • [🖥️ Youtu-VL-GUI](./youtu-vl-gui/README.md)
+[📃 License](LICENSE) • [💻 Code](https://github.com/TencentCloudADP/youtu-vl) • [📑 Technical Report](https://arxiv.org/abs/2601.19798) • [📊 Benchmarks](#vl-benchmarks) • [🚀 Getting Started](#quickstart) • [🤗 Models](https://huggingface.co/collections/tencent/youtu) • [🖥️ Youtu-VL-GUI](#youtu-vl-gui)
 </div>
 
 ## 🎯 Introduction
