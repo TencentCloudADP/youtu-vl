@@ -31,11 +31,17 @@
 
 ## <img src="./youtu-vl-gui/assets/icon-benchmarks.svg" width="32" align="absmiddle" alt="">Benchmarks
 
+
 Youtu-VL-GUI activates **3B of its 35B parameters** per output token. It ranks first among the open-source models in our GUI-only comparison on these three benchmarks:
 
 ![MacAgentBench: 75.0% pass rate. MacArena: 89.6% pass rate. OSWorld 2.1: 56.1 points with partial credit.](./youtu-vl-gui/assets/benchmark-highlights.svg)
 
 On Windows Agent Arena, the pass rate rose from 61.0% for the base model to **67.5%**. The agent also completed **206 of 300** OfficeBench workflows and **458 of 642** WordEval edits.
+
+### Model size vs. GUI-only score · Six benchmarks
+![GUI-only scores by total parameter count on MacAgentBench, MacArena, Windows Agent Arena, OSWorld 2.1, OfficeBench, and WordEval](./youtu-vl-gui/assets/teaser.png)
+
+Dashed lines trace the best scores achieved by open-source baselines up to each model size. Points marked † are from OSWorld 2.0 and do not count toward the OSWorld 2.1 comparison.
 
 ### Desktop control scores · [Table 4](https://arxiv.org/pdf/2612.48633v1#page=16)
 
@@ -139,11 +145,6 @@ Scores range from 0 to 100. Higher is better. **Bold** and <ins>underlined</ins>
 Outside the Hybrid column, scores are GUI-only unless marked <sup>H</sup> (Hybrid). Asterisks (<sup>&#42;</sup>) mark our own evaluations. A dash (–) means no score was reported. Bracketed numbers refer to the [paper’s bibliography](https://arxiv.org/pdf/2612.48633v1#page=22).
 
 <sub>Training included trajectories from MacAgentBench, OSWorld-Verified, and OSWorld 2.1.</sub>
-
-### Model size vs. GUI-only score · Six benchmarks
-![GUI-only scores by total parameter count on MacAgentBench, MacArena, Windows Agent Arena, OSWorld 2.1, OfficeBench, and WordEval](./youtu-vl-gui/assets/teaser.png)
-
-Dashed lines trace the best scores achieved by open-source baselines up to each model size. Points marked † are from OSWorld 2.0 and do not count toward the OSWorld 2.1 comparison.
 
 <a id="gui-method"></a>
 
