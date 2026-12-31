@@ -28,7 +28,7 @@
 <link rel="icon" href="assets/youtu.png" type="image/png" sizes="40x40">
 
 <link rel="stylesheet" href="base.css">
-<link rel="stylesheet" href="project.css">
+<link rel="stylesheet" href="project.css?v=2">
 <script defer src="site.js"></script><script defer src="project.js"></script>
 </head>
 <body id="top" data-entry="speed" data-home="index.html" data-home-title="Youtu-VL-GUI × Freedive — A compact vision-language model for computer use" data-share-text="Youtu-VL-GUI × Freedive
@@ -52,10 +52,13 @@ Our compact model keeps up with much larger general-purpose models on GUI tasks.
 <h1 id="project-title" lang="en"><span class="model-name">Youtu-VL-GUI</span> <span class="partner"><span class="times">×</span> <span class="engineering"><svg viewBox="0 0 32 30" class="mark" aria-hidden="true" width="34" height="32"><circle cx="16" cy="4.4" r="3.1" fill="currentColor"/><path d="M2.3 8.5 16 16.6 29.7 8.5M2.3 18.1 16 26.2 29.7 18.1" fill="none" stroke="currentColor" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/></svg>Freedive</span></span></h1>
 <p class="subtitle">A compact model that rivals larger general-purpose models on GUI tasks</p>
 <p class="intro"><span class="model-scope">With Freedive, it feels as responsive as Skydive, even when you change your mind mid-task.</span><span class="rollout">We’ll release the model first, then publish the Freedive code in stages.</span></p>
-<div class="quick-links"><a class="pill results-link" href="#benchmarks"><svg class="icon i-table" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18.5h18M5 15V9m7 6V4m7 11v-4" stroke-width="2"/></svg>Benchmarks</a><button class="pill lead-button" data-watch="film"><svg class="icon i-play" viewBox="0 0 24 24" aria-hidden="true"><use href="#fd-i-play"></use></svg>Watch film<small>1:20</small></button><a class="pill paper-link" href="https://arxiv.org/pdf/2612.48633" target="_blank" rel="noopener noreferrer" title="Read the Youtu-VL-GUI paper on arXiv (PDF, opens in a new tab)" aria-label="Read the Youtu-VL-GUI paper on arXiv (PDF, opens in a new tab)"><svg class="icon i-file" viewBox="0 0 24 24" aria-hidden="true"><use href="#fd-i-file"></use></svg>Paper</a><a class="pill recording-jump" href="#demos"><svg class="icon i-screen" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8m-4-3v3"/></svg>Recordings</a></div>
-<div class="project-links">
-<a href="https://huggingface.co/papers/2612.48633" target="_blank" rel="noopener noreferrer" aria-label="Hugging Face Paper (opens in a new tab)">Hugging Face Paper<svg class="icon i-external" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6.5 5H19v12.5"/></svg></a>
-<a href="https://github.com/TencentCloudADP/youtu-vl.git" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)">GitHub<svg class="icon i-external" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6.5 5H19v12.5"/></svg></a>
+<div class="quick-links">
+<a class="pill huggingface-link" href="https://huggingface.co/papers/2612.48633" target="_blank" rel="noopener noreferrer" aria-label="Hugging Face Paper (opens in a new tab)"><img class="icon" src="assets/huggingface.svg" width="20" height="20" alt="">Hugging Face Paper</a>
+<a class="pill results-link" href="#benchmarks"><svg class="icon i-table" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18.5h18M5 15V9m7 6V4m7 11v-4" stroke-width="2"/></svg>Benchmarks</a>
+<button class="pill lead-button" data-watch="film"><svg class="icon i-play" viewBox="0 0 24 24" aria-hidden="true"><use href="#fd-i-play"></use></svg>Watch film<small>1:20</small></button>
+<a class="pill paper-link" href="https://arxiv.org/pdf/2612.48633" target="_blank" rel="noopener noreferrer" title="Read the Youtu-VL-GUI paper on arXiv (PDF, opens in a new tab)" aria-label="arXiv Paper (PDF, opens in a new tab)"><svg class="icon i-file" viewBox="0 0 24 24" aria-hidden="true"><use href="#fd-i-file"></use></svg>arXiv Paper</a>
+<a class="pill recording-jump" href="#demos"><svg class="icon i-screen" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8m-4-3v3"/></svg>Recordings</a>
+<a class="pill github-link" href="https://github.com/TencentCloudADP/youtu-vl.git" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><img class="icon" src="assets/github.svg" width="20" height="20" alt="">GitHub</a>
 </div>
 </div>
 <section class="arc showcase" data-kind="film" aria-label="Launch film and desktop recordings" aria-roledescription="carousel">
@@ -134,7 +137,7 @@ Our compact model keeps up with much larger general-purpose models on GUI tasks.
 <div class="scores-head">
 <h2 id="results-title">Benchmark results</h2>
 <div class="score-downloads">
-<a class="score-file paper-link" href="https://arxiv.org/pdf/2612.48633" target="_blank" rel="noopener noreferrer" title="Read the Youtu-VL-GUI paper on arXiv (PDF, opens in a new tab)" aria-label="Read the Youtu-VL-GUI paper on arXiv (PDF, opens in a new tab)"><svg class="icon i-file" viewBox="0 0 24 24" aria-hidden="true"><use href="#fd-i-file"></use></svg>Paper</a>
+<a class="score-file paper-link" href="https://arxiv.org/pdf/2612.48633" target="_blank" rel="noopener noreferrer" title="Read the Youtu-VL-GUI paper on arXiv (PDF, opens in a new tab)" aria-label="arXiv Paper (PDF, opens in a new tab)"><svg class="icon i-file" viewBox="0 0 24 24" aria-hidden="true"><use href="#fd-i-file"></use></svg>arXiv Paper</a>
 <a class="score-file" href="Youtu-VL-GUI-benchmarks-en.png" download="Youtu-VL-GUI-benchmarks-en.png" aria-label="Download the chart as PNG"><svg class="icon i-download" viewBox="0 0 24 24" aria-hidden="true"><use href="#fd-i-download"></use></svg>Chart</a>
 <a class="score-file" href="Youtu-VL-GUI-benchmarks-en.csv" download="Youtu-VL-GUI-benchmarks-en.csv" aria-label="Download all four benchmarks as CSV"><svg class="icon i-download" viewBox="0 0 24 24" aria-hidden="true"><use href="#fd-i-download"></use></svg>CSV</a>
 </div>
