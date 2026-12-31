@@ -31,7 +31,6 @@
 
 ## <img src="./youtu-vl-gui/assets/icon-benchmarks.svg" width="32" align="absmiddle" alt="">Benchmarks
 
-
 Youtu-VL-GUI activates **3B of its 35B parameters** per output token. It ranks first among the open-source models in our GUI-only comparison on these three benchmarks:
 
 ![MacAgentBench: 75.0% pass rate. MacArena: 89.6% pass rate. OSWorld 2.1: 56.1 points with partial credit.](./youtu-vl-gui/assets/benchmark-highlights.svg)
@@ -43,106 +42,71 @@ On Windows Agent Arena, the pass rate rose from 61.0% for the base model to **67
 
 Dashed lines trace the best scores achieved by open-source baselines up to each model size. Points marked † are from OSWorld 2.0 and do not count toward the OSWorld 2.1 comparison.
 
-### Desktop control scores · [Table 4](https://arxiv.org/pdf/2612.48633v1#page=16)
+### GUI-only desktop results
 
-Scores range from 0 to 100. Higher is better. **Bold** and <ins>underlined</ins> values mark the best and second-best open-source scores in each column across all tool settings. The rankings exclude OSWorld 2.0 results (<sup>†</sup>).
+All five models used screenshots, a mouse, and a keyboard, with no access to a shell or application APIs.
+
+![GUI-only results for five models. Youtu-VL-GUI scored 83.1 on OSWorld-Verified, 56.1 on OSWorld 2.1, 67.5 on Windows Agent Arena, and 75.0 on MacAgentBench.](./youtu-vl-gui/assets/gui-only-results.svg)
+
+Scores are out of 100. **Bold** marks the highest score in each column. OSWorld 2.1 awards partial credit (PG) for completed subgoals.
+
+A [public evaluation](https://github.com/xlang-ai/OSWorld/issues/591) reported 84.7 for GLM-5.3-Flash on OSWorld-Verified. We measured the other 19 scores.
+
+<details>
+<summary>View scores as text</summary>
 
 <table>
   <thead>
     <tr>
-      <th rowspan="2" align="left">Model</th>
-      <th rowspan="2">Parameters<br><sub>total / active</sub></th>
-      <th rowspan="2">MacAgentBench</th>
-      <th rowspan="2">MacArena</th>
-      <th rowspan="2">Windows<br>Agent Arena</th>
-      <th rowspan="2">OSWorld-<br>Verified</th>
-      <th colspan="2">OSWorld 2.1</th>
+      <th scope="col" align="left">Model<br><sub>Total / active parameters</sub></th>
+      <th scope="col" align="center">OSWorld-Verified<br><sub>Ubuntu</sub></th>
+      <th scope="col" align="center">OSWorld 2.1<br><sub>Ubuntu · PG</sub></th>
+      <th scope="col" align="center">WAA<br><sub>Windows Agent Arena</sub></th>
+      <th scope="col" align="center">MacAgentBench<br><sub>macOS</sub></th>
     </tr>
-    <tr><th>GUI-only</th><th>Hybrid</th></tr>
   </thead>
   <tbody>
-    <tr><th colspan="8" align="left">Closed-source models</th></tr>
-    <tr align="center">
-      <td align="left">Claude Sonnet 5 <sup>[37]</sup></td><td>Unknown</td>
-      <td>–</td><td>–</td><td>–</td><td>81.2</td>
-      <td>57.0</td><td>–</td>
+    <tr>
+      <td align="left"><strong>Youtu-VL-GUI</strong><br><sub>35B / 3B</sub></td>
+      <td align="center">83.1</td>
+      <td align="center"><strong>56.1</strong></td>
+      <td align="center">67.5</td>
+      <td align="center"><strong>75.0</strong></td>
     </tr>
-    <tr align="center">
-      <td align="left">Claude Sonnet 5.5 <sup>[38]</sup></td><td>Unknown</td>
-      <td>–</td><td>–</td><td>–</td><td>–</td>
-      <td>80.1</td><td>–</td>
+    <tr>
+      <td align="left">DeepSeek-V4.1-Flash-1214<br><sub>552B / 16B</sub></td>
+      <td align="center">78.8</td>
+      <td align="center">46.2</td>
+      <td align="center"><strong>71.9</strong></td>
+      <td align="center">69.8</td>
     </tr>
-    <tr align="center">
-      <td align="left">GPT-5.6 Luna <sup>[39]</sup></td><td>Unknown</td>
-      <td>–</td><td>–</td><td>–</td><td>77.3</td>
-      <td>46.3<sup>†</sup></td><td>45.6<sup>†</sup></td>
+    <tr>
+      <td align="left">Holo4-35B-A3B<br><sub>35B / 3B</sub></td>
+      <td align="center">77.3</td>
+      <td align="center">23.0</td>
+      <td align="center">59.1</td>
+      <td align="center">51.2</td>
     </tr>
-    <tr align="center">
-      <td align="left">GPT-5.6 Sol <sup>[39]</sup></td><td>Unknown</td>
-      <td>–</td><td>–</td><td>70.0</td><td>83.6</td>
-      <td>59.0<sup>†</sup></td><td>70.4</td>
+    <tr>
+      <td align="left">GLM-5.3-Flash<br><sub>320B / 18B</sub></td>
+      <td align="center"><strong>84.7</strong></td>
+      <td align="center">52.2</td>
+      <td align="center">69.3</td>
+      <td align="center">71.1</td>
     </tr>
-    <tr align="center">
-      <td align="left">GPT-6.1 Terra (Max) <sup>[40]</sup></td><td>Unknown</td>
-      <td>–</td><td>–</td><td>–</td><td>–</td>
-      <td>–</td><td>74.2</td>
-    </tr>
-    <tr align="center">
-      <td align="left">GPT-6.2 Sol <sup>[41]</sup></td><td>Unknown</td>
-      <td>–</td><td>–</td><td>–</td><td>–</td>
-      <td>78.0</td><td>75.5</td>
-    </tr>
-    <tr><th colspan="8" align="left">Open-source generalists</th></tr>
-    <tr align="center">
-      <td align="left">Qwen3.8-Max <sup>[42]</sup></td><td>2.4T / 95B</td>
-      <td><ins>74.3</ins><sup>H</sup></td><td>–</td><td>–</td><td>82.8</td>
-      <td>46.9</td><td>64.0</td>
-    </tr>
-    <tr align="center">
-      <td align="left">Qwen4-35B-A3B <sup>[33]</sup></td><td>35B / 3B</td>
-      <td>67.0<sup>*</sup></td><td>83.3<sup>*</sup></td><td>61.0<sup>*</sup></td><td>40.1<sup>*</sup></td>
-      <td>23.5<sup>*</sup></td><td>56.6</td>
-    </tr>
-    <tr align="center">
-      <td align="left">DeepSeek-V4.1-Flash-1214 <sup>[43]</sup></td><td>552B / 16B</td>
-      <td>69.8<sup>*</sup></td><td>85.4<sup>*</sup></td><td><strong>71.9</strong><sup>*</sup></td><td>78.8<sup>*</sup></td>
-      <td>46.2<sup>*</sup></td><td><strong>83.3</strong></td>
-    </tr>
-    <tr align="center">
-      <td align="left">GLM-5.3-Flash <sup>[44]</sup></td><td>320B / 18B</td>
-      <td>71.1<sup>*</sup></td><td><ins>87.5</ins><sup>*</sup></td><td><ins>69.3</ins><sup>*</sup></td><td>84.7</td>
-      <td><ins>52.2</ins><sup>*</sup></td><td><ins>64.9</ins></td>
-    </tr>
-    <tr align="center">
-      <td align="left">Kimi-K3 <sup>[45]</sup></td><td>2.8T / 104B</td>
-      <td>–</td><td>–</td><td>–</td><td><ins>84.8</ins></td>
-      <td>55.9<sup>†</sup></td><td>58.3<sup>†</sup></td>
-    </tr>
-    <tr><th colspan="8" align="left">Open-source specialists</th></tr>
-    <tr align="center">
-      <td align="left">Qwen-CUA <sup>[32]</sup></td><td>397B / 17B</td>
-      <td>69.2</td><td>–</td><td>50.4</td><td><strong>86.2</strong></td>
-      <td>48.4<sup>†</sup></td><td>–</td>
-    </tr>
-    <tr align="center">
-      <td align="left">CUA-Master <sup>[46]</sup></td><td>27B (dense)</td>
-      <td>59.9<sup>H</sup></td><td>–</td><td>56.2</td><td>80.2</td>
-      <td>36.9<sup>†</sup></td><td>36.3<sup>†</sup></td>
-    </tr>
-    <tr align="center">
-      <td align="left">Holo4-35B-A3B <sup>[47]</sup></td><td>35B / 3B</td>
-      <td>51.2<sup>*</sup></td><td>62.5<sup>*</sup></td><td>59.1<sup>*</sup></td><td>77.3<sup>*</sup></td>
-      <td>23.0<sup>*</sup></td><td>30.1</td>
-    </tr>
-    <tr align="center">
-      <td align="left"><strong>Youtu-VL-GUI</strong></td><td>35B / 3B</td>
-      <td><strong>75.0</strong></td><td><strong>89.6</strong></td><td>67.5</td><td>83.1</td>
-      <td><strong>56.1</strong></td><td>62.8</td>
+    <tr>
+      <td align="left">Qwen4-35B-A3B<br><sub>35B / 3B</sub></td>
+      <td align="center">40.1</td>
+      <td align="center">23.5</td>
+      <td align="center">61.0</td>
+      <td align="center">67.0</td>
     </tr>
   </tbody>
 </table>
 
-Outside the Hybrid column, scores are GUI-only unless marked <sup>H</sup> (Hybrid). Asterisks (<sup>&#42;</sup>) mark our own evaluations. A dash (–) means no score was reported. Bracketed numbers refer to the [paper’s bibliography](https://arxiv.org/pdf/2612.48633v1#page=22).
+</details>
+
+[Full comparison in Table 4](https://arxiv.org/pdf/2612.48633v1#page=16)
 
 <sub>Training included trajectories from MacAgentBench, OSWorld-Verified, and OSWorld 2.1.</sub>
 

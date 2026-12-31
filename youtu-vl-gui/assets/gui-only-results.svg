@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="434" viewBox="0 0 1000 434" role="img" aria-labelledby="title desc">
+  <title id="title">GUI-only desktop results</title>
+  <desc id="desc">Scores out of 100 for five models. Youtu-VL-GUI leads on OSWorld 2.1 and MacAgentBench, GLM-5.3-Flash on OSWorld-Verified, and DeepSeek-V4.1-Flash-1214 on Windows Agent Arena.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #111b2e; text-anchor: middle; font-variant-numeric: tabular-nums; }
+    .bg { fill: #fff; }
+    .heading { font-size: 16px; font-weight: 600; }
+    .label { text-anchor: start; font-size: 17px; font-weight: 500; }
+    .sub { font-size: 14px; font-weight: 400; fill: #586677; }
+    .left { text-anchor: start; }
+    .score { font-size: 21px; }
+    .best { font-weight: 700; }
+    .track { fill: #e9edf2; }
+    .bar { fill: #7d90a8; }
+    .rule { fill: none; stroke: #dce3eb; }
+    .ours .bg { fill: #edf5ff; }
+    .ours text { fill: #125699; }
+    .ours .label { font-weight: 700; }
+    .ours .sub { fill: #375d87; }
+    .ours .track { fill: #d2e3f6; }
+    .ours .bar { fill: #185fa9; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #ecf2f8; }
+      .bg { fill: #0d1117; }
+      .sub { fill: #a7b7c9; }
+      .track { fill: #293746; }
+      .bar { fill: #91a7c1; }
+      .rule { stroke: #303e4e; }
+      .ours .bg { fill: #102943; }
+      .ours text { fill: #8cc8ff; }
+      .ours .sub { fill: #bbd7ef; }
+      .ours .track { fill: #23486b; }
+      .ours .bar { fill: #58adff; }
+    }
+  </style>
+  <rect class="bg" width="1000" height="434"/>
+  <g class="heading">
+    <text class="left" x="16" y="24">Model</text>
+    <text class="sub left" x="16" y="46">Total / active parameters</text>
+    <text x="350" y="24">OSWorld-Verified</text>
+    <text class="sub" x="350" y="46">Ubuntu</text>
+    <text x="530" y="24">OSWorld 2.1</text>
+    <text class="sub" x="530" y="46">Ubuntu · PG</text>
+    <text x="710" y="24">WAA</text>
+    <text class="sub" x="710" y="46">Windows Agent Arena</text>
+    <text x="900" y="24">MacAgentBench</text>
+    <text class="sub" x="900" y="46">macOS</text>
+  </g>
+  <g class="ours" transform="translate(0 63)">
+    <rect class="bg" width="1000" height="74"/>
+    <text class="label" x="16" y="32">Youtu-VL-GUI</text>
+    <text class="sub left" x="16" y="54">35B / 3B</text>
+    <g transform="translate(350 0)">
+      <text class="score" y="37">83.1</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="83.1" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(530 0)">
+      <text class="score best" y="37">56.1</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="56.1" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(710 0)">
+      <text class="score" y="37">67.5</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="67.5" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(900 0)">
+      <text class="score best" y="37">75.0</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="75.0" height="5" rx="2.5"/>
+    </g>
+  </g>
+  <g transform="translate(0 137)">
+    <text class="label" x="16" y="32">DeepSeek-V4.1-Flash-1214</text>
+    <text class="sub left" x="16" y="54">552B / 16B</text>
+    <g transform="translate(350 0)">
+      <text class="score" y="37">78.8</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="78.8" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(530 0)">
+      <text class="score" y="37">46.2</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="46.2" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(710 0)">
+      <text class="score best" y="37">71.9</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="71.9" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(900 0)">
+      <text class="score" y="37">69.8</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="69.8" height="5" rx="2.5"/>
+    </g>
+  </g>
+  <g transform="translate(0 211)">
+    <text class="label" x="16" y="32">Holo4-35B-A3B</text>
+    <text class="sub left" x="16" y="54">35B / 3B</text>
+    <g transform="translate(350 0)">
+      <text class="score" y="37">77.3</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="77.3" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(530 0)">
+      <text class="score" y="37">23.0</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="23.0" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(710 0)">
+      <text class="score" y="37">59.1</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="59.1" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(900 0)">
+      <text class="score" y="37">51.2</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="51.2" height="5" rx="2.5"/>
+    </g>
+  </g>
+  <g transform="translate(0 285)">
+    <text class="label" x="16" y="32">GLM-5.3-Flash</text>
+    <text class="sub left" x="16" y="54">320B / 18B</text>
+    <g transform="translate(350 0)">
+      <text class="score best" y="37">84.7</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="84.7" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(530 0)">
+      <text class="score" y="37">52.2</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="52.2" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(710 0)">
+      <text class="score" y="37">69.3</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="69.3" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(900 0)">
+      <text class="score" y="37">71.1</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="71.1" height="5" rx="2.5"/>
+    </g>
+  </g>
+  <g transform="translate(0 359)">
+    <text class="label" x="16" y="32">Qwen4-35B-A3B</text>
+    <text class="sub left" x="16" y="54">35B / 3B</text>
+    <g transform="translate(350 0)">
+      <text class="score" y="37">40.1</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="40.1" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(530 0)">
+      <text class="score" y="37">23.5</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="23.5" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(710 0)">
+      <text class="score" y="37">61.0</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="61.0" height="5" rx="2.5"/>
+    </g>
+    <g transform="translate(900 0)">
+      <text class="score" y="37">67.0</text>
+      <rect class="track" x="-50" y="49" width="100" height="5" rx="2.5"/>
+      <rect class="bar" x="-50" y="49" width="67.0" height="5" rx="2.5"/>
+    </g>
+  </g>
+  <path class="rule" d="M0 63.5h1000 M0 137.5h1000 M0 211.5h1000 M0 285.5h1000 M0 359.5h1000 M0 433.5h1000"/>
+</svg>
