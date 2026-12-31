@@ -135,11 +135,17 @@ We plan to release the Youtu-VL-GUI model first, then publish the Freedive code 
 
 ## <img src="assets/icon-citation.svg" width="32" align="absmiddle" alt="">Citation
 
-```bibtex
-@misc{youtu-vl-gui,
-  title  = {{Youtu-VL-GUI}: A Compact {GUI}-Only Agent Toward High-Performance Computer Use},
-  author = {{Youtu-VL-GUI Team}},
-  url    = {https://arxiv.org/abs/2612.48633}
+If you find our work useful in your research, please consider citing our paper:
+
+```
+@article{youtu-vl-gui,
+  title={Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use},
+  author={{Youtu-VL-GUI Team}},
+  year={2026},
+  eprint={2612.48633},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2612.48633},
 }
 ```
 
