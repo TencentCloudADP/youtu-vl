@@ -118,6 +118,8 @@ A [public evaluation](https://github.com/xlang-ai/OSWorld/issues/591) reported 8
 
 ## <img src="assets/icon-method.svg" width="32" align="absmiddle" alt="">How it works
 
+<img src="assets/desktop-preview.webp" width="100%" alt="Youtu-VL-GUI, a desktop agent for macOS, Windows, and Ubuntu, shown with spreadsheet, Blender, and image editor windows.">
+
 **Youtu-VL-GUI chooses the actions. Freedive carries them out.** The model can click a spreadsheet cell, enter a value, and press Enter in one turn. When it opens **Save As**, it asks for a fresh screenshot to check which field has focus before typing the filename.
 
 **Long workflows.** At 200K input tokens, the agent drops earlier reasoning but keeps instructions and actions. This kept 107 of 108 OSWorld 2.1 workflows within the context budget. The agent earned at least half credit on 65 workflows.
