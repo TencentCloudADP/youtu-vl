@@ -14,8 +14,7 @@
   <a href="#gui-results">Results</a> &nbsp;·&nbsp;
   <a href="#gui-method">Method</a> &nbsp;·&nbsp;
   <a href="#gui-release">Release</a> &nbsp;·&nbsp;
-  <a href="#gui-citation">Cite</a> &nbsp;·&nbsp;
-  <a href="#youtu-vl">Youtu-VL</a>
+  <a href="#gui-citation">Cite</a>
 </p>
 
 <picture>
@@ -30,7 +29,7 @@
 
 <a id="gui-results"></a>
 
-## <img src="./youtu-vl-gui/assets/icon-benchmarks.svg" width="32" align="absmiddle" alt="">GUI Benchmarks
+## <img src="./youtu-vl-gui/assets/icon-benchmarks.svg" width="32" align="absmiddle" alt="">Benchmarks
 
 Youtu-VL-GUI activates **3B of its 35B parameters** per output token. It ranks first among the open-source models in our GUI-only comparison on these three benchmarks:
 
@@ -38,38 +37,113 @@ Youtu-VL-GUI activates **3B of its 35B parameters** per output token. It ranks f
 
 On Windows Agent Arena, the pass rate rose from 61.0% for the base model to **67.5%**. The agent also completed **206 of 300** OfficeBench workflows and **458 of 642** WordEval edits.
 
-### All eight benchmarks · Base vs. agent
-We compared Qwen4-35B-A3B (**Base**) with Youtu-VL-GUI (**Agent**) without shell access or application APIs. Scores range from 0 to 100. Higher is better.
+### Desktop control scores · [Table 4](https://arxiv.org/pdf/2612.48633v1#page=16)
 
-The agent improved on its base model by more than six percentage points on both macOS benchmarks and Windows Agent Arena. It also earned the highest GUI-only score in our CADWorld comparison of saved FreeCAD projects.
+Scores range from 0 to 100. Higher is better. **Bold** and <ins>underlined</ins> values mark the best and second-best open-source scores in each column across all tool settings. The rankings exclude OSWorld 2.0 results (<sup>†</sup>).
 
-| Benchmark | Base | Agent |
-| :--- | ---: | ---: |
-| MacAgentBench | 67.0 | **75.0** |
-| MacArena | 83.3 | **89.6** |
-| Windows Agent Arena | 61.0 | **67.5** |
-| OSWorld-Verified | 40.1 | **83.1** |
-| OSWorld 2.1 | 23.5 | **56.1** |
-| OfficeBench | 58.0 | **68.7** |
-| WordEval | 63.4 | **71.3** |
-| CADWorld | 3.0 | **11.0** |
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2" align="left">Model</th>
+      <th rowspan="2">Parameters<br><sub>total / active</sub></th>
+      <th rowspan="2">MacAgentBench</th>
+      <th rowspan="2">MacArena</th>
+      <th rowspan="2">Windows<br>Agent Arena</th>
+      <th rowspan="2">OSWorld-<br>Verified</th>
+      <th colspan="2">OSWorld 2.1</th>
+    </tr>
+    <tr><th>GUI-only</th><th>Hybrid</th></tr>
+  </thead>
+  <tbody>
+    <tr><th colspan="8" align="left">Closed-source models</th></tr>
+    <tr align="center">
+      <td align="left">Claude Sonnet 5 <sup>[37]</sup></td><td>Unknown</td>
+      <td>–</td><td>–</td><td>–</td><td>81.2</td>
+      <td>57.0</td><td>–</td>
+    </tr>
+    <tr align="center">
+      <td align="left">Claude Sonnet 5.5 <sup>[38]</sup></td><td>Unknown</td>
+      <td>–</td><td>–</td><td>–</td><td>–</td>
+      <td>80.1</td><td>–</td>
+    </tr>
+    <tr align="center">
+      <td align="left">GPT-5.6 Luna <sup>[39]</sup></td><td>Unknown</td>
+      <td>–</td><td>–</td><td>–</td><td>77.3</td>
+      <td>46.3<sup>†</sup></td><td>45.6<sup>†</sup></td>
+    </tr>
+    <tr align="center">
+      <td align="left">GPT-5.6 Sol <sup>[39]</sup></td><td>Unknown</td>
+      <td>–</td><td>–</td><td>70.0</td><td>83.6</td>
+      <td>59.0<sup>†</sup></td><td>70.4</td>
+    </tr>
+    <tr align="center">
+      <td align="left">GPT-6.1 Terra (Max) <sup>[40]</sup></td><td>Unknown</td>
+      <td>–</td><td>–</td><td>–</td><td>–</td>
+      <td>–</td><td>74.2</td>
+    </tr>
+    <tr align="center">
+      <td align="left">GPT-6.2 Sol <sup>[41]</sup></td><td>Unknown</td>
+      <td>–</td><td>–</td><td>–</td><td>–</td>
+      <td>78.0</td><td>75.5</td>
+    </tr>
+    <tr><th colspan="8" align="left">Open-source generalists</th></tr>
+    <tr align="center">
+      <td align="left">Qwen3.8-Max <sup>[42]</sup></td><td>2.4T / 95B</td>
+      <td><ins>74.3</ins><sup>H</sup></td><td>–</td><td>–</td><td>82.8</td>
+      <td>46.9</td><td>64.0</td>
+    </tr>
+    <tr align="center">
+      <td align="left">Qwen4-35B-A3B <sup>[33]</sup></td><td>35B / 3B</td>
+      <td>67.0<sup>*</sup></td><td>83.3<sup>*</sup></td><td>61.0<sup>*</sup></td><td>40.1<sup>*</sup></td>
+      <td>23.5<sup>*</sup></td><td>56.6</td>
+    </tr>
+    <tr align="center">
+      <td align="left">DeepSeek-V4.1-Flash-1214 <sup>[43]</sup></td><td>552B / 16B</td>
+      <td>69.8<sup>*</sup></td><td>85.4<sup>*</sup></td><td><strong>71.9</strong><sup>*</sup></td><td>78.8<sup>*</sup></td>
+      <td>46.2<sup>*</sup></td><td><strong>83.3</strong></td>
+    </tr>
+    <tr align="center">
+      <td align="left">GLM-5.3-Flash <sup>[44]</sup></td><td>320B / 18B</td>
+      <td>71.1<sup>*</sup></td><td><ins>87.5</ins><sup>*</sup></td><td><ins>69.3</ins><sup>*</sup></td><td>84.7</td>
+      <td><ins>52.2</ins><sup>*</sup></td><td><ins>64.9</ins></td>
+    </tr>
+    <tr align="center">
+      <td align="left">Kimi-K3 <sup>[45]</sup></td><td>2.8T / 104B</td>
+      <td>–</td><td>–</td><td>–</td><td><ins>84.8</ins></td>
+      <td>55.9<sup>†</sup></td><td>58.3<sup>†</sup></td>
+    </tr>
+    <tr><th colspan="8" align="left">Open-source specialists</th></tr>
+    <tr align="center">
+      <td align="left">Qwen-CUA <sup>[32]</sup></td><td>397B / 17B</td>
+      <td>69.2</td><td>–</td><td>50.4</td><td><strong>86.2</strong></td>
+      <td>48.4<sup>†</sup></td><td>–</td>
+    </tr>
+    <tr align="center">
+      <td align="left">CUA-Master <sup>[46]</sup></td><td>27B (dense)</td>
+      <td>59.9<sup>H</sup></td><td>–</td><td>56.2</td><td>80.2</td>
+      <td>36.9<sup>†</sup></td><td>36.3<sup>†</sup></td>
+    </tr>
+    <tr align="center">
+      <td align="left">Holo4-35B-A3B <sup>[47]</sup></td><td>35B / 3B</td>
+      <td>51.2<sup>*</sup></td><td>62.5<sup>*</sup></td><td>59.1<sup>*</sup></td><td>77.3<sup>*</sup></td>
+      <td>23.0<sup>*</sup></td><td>30.1</td>
+    </tr>
+    <tr align="center">
+      <td align="left"><strong>Youtu-VL-GUI</strong></td><td>35B / 3B</td>
+      <td><strong>75.0</strong></td><td><strong>89.6</strong></td><td>67.5</td><td>83.1</td>
+      <td><strong>56.1</strong></td><td>62.8</td>
+    </tr>
+  </tbody>
+</table>
 
-- **Pass rates:** MacAgentBench and MacArena on macOS, Windows Agent Arena on Windows, and OfficeBench. WordEval uses a case-weighted pass rate.
-- **Task scores:** On Ubuntu, OSWorld-Verified reports the mean grade and excludes tasks requiring Google Drive authorization. OSWorld 2.1 weights workflows equally and awards partial credit for completed subgoals. CADWorld reports an overall project score.
+Outside the Hybrid column, scores are GUI-only unless marked <sup>H</sup> (Hybrid). Asterisks (<sup>&#42;</sup>) mark our own evaluations. A dash (–) means no score was reported. Bracketed numbers refer to the [paper’s bibliography](https://arxiv.org/pdf/2612.48633v1#page=22).
+
+<sub>Training included trajectories from MacAgentBench, OSWorld-Verified, and OSWorld 2.1.</sub>
 
 ### Model size vs. GUI-only score · Six benchmarks
 ![GUI-only scores by total parameter count on MacAgentBench, MacArena, Windows Agent Arena, OSWorld 2.1, OfficeBench, and WordEval](./youtu-vl-gui/assets/teaser.png)
 
 Dashed lines trace the best scores achieved by open-source baselines up to each model size. Points marked † are from OSWorld 2.0 and do not count toward the OSWorld 2.1 comparison.
-
-### What changes with shell access? · OSWorld
-On OSWorld 2.1, Youtu-VL-GUI scored **56.1** using the GUI alone and **62.8** with shell access, a gain of **6.7 points**.
-
-![GUI-only and hybrid OSWorld scores for eight models, with the gap between them](./youtu-vl-gui/assets/intro_tool_gap.png)
-
-Bars show GUI-only scores. Circles show hybrid scores. The gap is the hybrid score minus the GUI-only score, in percentage points. Results are for OSWorld 2.1 unless marked † (2.0).
-
-<sub>Training included trajectories from MacAgentBench, OSWorld-Verified, and OSWorld 2.1.</sub>
 
 <a id="gui-method"></a>
 
@@ -87,7 +161,7 @@ Bars show GUI-only scores. Circles show hybrid scores. The gap is the hybrid sco
 
 ## <img src="./youtu-vl-gui/assets/icon-release.svg" width="32" align="absmiddle" alt="">Release
 
-We plan to release the Youtu-VL-GUI model first, then publish the Freedive code in stages. The [Youtu-VL quickstart](#quickstart) covers the separate 4B vision-language model.
+We plan to release the Youtu-VL-GUI model first, then publish the Freedive code in stages.
 
 <a id="gui-citation"></a>
 
@@ -109,7 +183,7 @@ We plan to release the Youtu-VL-GUI model first, then publish the Freedive code 
 
 # <img src="assets/youtu-vl-logo.png" alt="Youtu-VL Logo" height="100px">
 
-[📃 License](LICENSE) • [💻 Code](https://github.com/TencentCloudADP/youtu-vl) • [📑 Technical Report](https://arxiv.org/abs/2601.19798) • [📊 Benchmarks](#benchmarks) • [🚀 Getting Started](#quickstart) • [🤗 Models](https://huggingface.co/collections/tencent/youtu) • [🖥️ Youtu-VL-GUI](./youtu-vl-gui/README.md)
+[📃 License](LICENSE) • [💻 Code](https://github.com/TencentCloudADP/youtu-vl) • [📑 Technical Report](https://arxiv.org/abs/2601.19798) • [📊 Benchmarks](#vl-benchmarks) • [🚀 Getting Started](#quickstart) • [🤗 Models](https://huggingface.co/collections/tencent/youtu) • [🖥️ Youtu-VL-GUI](./youtu-vl-gui/README.md)
 </div>
 
 ## 🎯 Introduction
@@ -143,7 +217,7 @@ We plan to release the Youtu-VL-GUI model first, then publish the Freedive code 
       <img src="assets/architecture.png" width="90%"/>
   <p>
 
-<a id="benchmarks"></a>
+<a id="vl-benchmarks"></a>
 ## 🏆 Model Performance
 
 ### Vision-Centric Tasks
